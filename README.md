@@ -1,1 +1,1 @@
-# cs61a animator
+# CS61A Animator Project
